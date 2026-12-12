@@ -2,6 +2,8 @@
 
 Serviço independente de Web Push da DULLSHIFT. O primeiro consumidor é o SlothMint.
 
+**Licença:** [LPC 1.0 / PSVL 1.0](LICENSE). Quer usar, adaptar ou integrar o serviço? Envie uma breve descrição para [PHnsilva1@gmail.com](mailto:PHnsilva1@gmail.com) e aguarde autorização expressa por escrito antes de começar.
+
 ## O que faz
 
 - `POST /api/subscriptions`: registra uma inscrição Web Push de um aplicativo autenticado;
